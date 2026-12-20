@@ -123,7 +123,7 @@ window.YUDUM_CONTENT = {
     {
       "id": "riviera",
       "title": "Riviera Zeytinyağı",
-      "image": "assets/images/stage-olive.webp",
+      "image": "assets/images/stage-riviera.webp",
       "body": "Yudum Egemden Riviera Zeytinyağı. Ürüne özel ambalaj görseli eklenecek."
     },
     {
