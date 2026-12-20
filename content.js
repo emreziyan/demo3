@@ -78,7 +78,7 @@ window.YUDUM_CONTENT = {
     {
       "id": "tadim",
       "title": "Zeytinyağı Tadımı",
-      "image": "assets/images/stage-olive.webp",
+      "image": "assets/images/stage-olive-cb11e847.webp",
       "intro": "Kokudan lezzete, zeytinyağını yakından tanıyın.",
       "body": "Zeytinyağının koku, tat ve dokusunu keşfetmeye davetlisiniz. Bu bölümde tadım dünyasından notlar ve uzmanlarımızın anlatımları yer alacak."
     },
@@ -101,13 +101,13 @@ window.YUDUM_CONTENT = {
     {
       "id": "aycicek",
       "title": "Ayçiçek Yağları",
-      "image": "assets/images/figma-imgYudumAycicekYagi1L.png",
+      "image": "assets/images/yudum-aycicek-1l-3461a352.png",
       "body": "Hafifim Hafifsin Hafif. Yudum Ayçiçek Yağı ürünlerini keşfedin."
     },
     {
       "id": "egemden",
       "title": "Egemden · Tüm Ürünler",
-      "image": "assets/images/figma-imgYudumEgemdenNaturelSizmaZeytinyagi1L.png",
+      "image": "assets/images/yudum-sizma-zengin-1l-1799b68c.png",
       "body": "Egemden zeytinyağı ailesini keşfedin.",
       "children": [
         "sizma",
@@ -117,13 +117,13 @@ window.YUDUM_CONTENT = {
     {
       "id": "sizma",
       "title": "Natürel Sızma Zeytinyağı",
-      "image": "assets/images/figma-imgYudumEgemdenNaturelSizmaZeytinyagi1L.png",
+      "image": "assets/images/yudum-sizma-zengin-1l-1799b68c.png",
       "body": "Yudum Egemden Natürel Sızma Zeytinyağı."
     },
     {
       "id": "riviera",
       "title": "Riviera Zeytinyağı",
-      "image": "assets/images/stage-riviera.webp",
+      "image": "assets/images/stage-riviera-e24300c7.webp",
       "body": "Yudum Egemden Riviera Zeytinyağı. Ürüne özel ambalaj görseli eklenecek."
     },
     {
@@ -140,7 +140,7 @@ window.YUDUM_CONTENT = {
     {
       "id": "endustriyel",
       "title": "Endüstriyel Çözümler",
-      "image": "assets/images/stage-sunflower-2x.webp",
+      "image": "assets/images/stage-sunflower-8265daef.webp",
       "body": "Endüstriyel mutfaklara yönelik çözümler. Kategori görseli geçicidir."
     },
     {
@@ -152,7 +152,7 @@ window.YUDUM_CONTENT = {
     {
       "id": "yudum-professional",
       "title": "Yudum Professional",
-      "image": "assets/images/current-imgAycicekYagiSisesi.png",
+      "image": "assets/images/yudum-aycicek-professional-20fb60d9.png",
       "body": "Profesyonel mutfaklara yönelik Yudum ürünleri. Kategori görseli geçicidir."
     }
   ],
@@ -190,7 +190,7 @@ window.YUDUM_CONTENT = {
     "seed": {
       "category": "YERLİ ÜRETİM",
       "title": "Bu toprağın tohumu.",
-      "image": "assets/images/stage-sunflower-2x.webp",
+      "image": "assets/images/stage-sunflower-8265daef.webp",
       "body": "YDM2239 yerli ayçiçeği projesi, yerli üretimin çiftçilerimizle birlikte büyümesini amaçlıyor.\n\nTohumdan şişeye uzanan üretim yolculuğunda toprağın bereketini ve üreticinin emeğini odağına alıyor."
     },
     "delice": {
@@ -208,7 +208,7 @@ window.YUDUM_CONTENT = {
     "sunflower": {
       "category": "SOFRANIN VAZGEÇİLMEZİ",
       "title": "Güneşten gelen bir yudum hafiflik.",
-      "image": "assets/images/stage-sunflower-2x.webp",
+      "image": "assets/images/stage-sunflower-8265daef.webp",
       "body": "Fırın yemeklerinden çıtır lezzetlere, sıcacık tencere yemeklerinden paylaşılan sofralara: Yudum Ayçiçek Yağı mutfaktaki günlük ilhamınıza eşlik eder.\n\nÜrün koleksiyonunu sayfanın üst bölümünden keşfedebilirsiniz."
     },
     "collection": {
