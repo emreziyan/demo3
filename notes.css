@@ -140,3 +140,5 @@ a[role="button"]{cursor:pointer}
 @media(min-width:901px){
  .stage .product-tab-icon{width:calc(28px / var(--s));height:calc(28px / var(--s))}
 }
+
+#iyilik.y-nature, #sosyal.y-social, #iyilik + .y-dunya-doku { background-color: #1F6B2E; }
