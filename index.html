@@ -1,7 +1,7 @@
 <!doctype html>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Yudum Anasayfa Konsepti</title>
+<title>Yudum · Her sofraya bir Yudum iyilik</title>
 <script>document.documentElement.lang = 'tr';</script>
 <meta name="description" content="İyiliği doğadan, hafifliği Yudum’dan. Ayçiçek yağları, Egemden zeytinyağları ve sofranıza ilham veren tarifler." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -600,7 +600,7 @@
 /* Product accordions: animated open/close (JS), rotating plus. */
 .stage .figma-plus{transition:transform .45s cubic-bezier(.16,1,.3,1)}
 .stage .acc details>p{overflow:hidden}
-/* Yudum Dünyası: looping video in place of the landscape image. */
+/* Topraktan Sofraya: looping video in place of the landscape image. */
 .y-landscape .y-landscape-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block}
 /* Stage CTA must match the site's 243x44 buttons at every width: counter the artboard scale. */
 @media(min-width:901px){
@@ -698,6 +698,7 @@
 </style>
 <link rel="stylesheet" href="notes.css">
 <link rel="stylesheet" href="journey.css">
+<link rel="stylesheet" href="konsept.css?v=film-fit-iyilik">
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="sunflower" viewBox="-50 -50 100 100">
@@ -752,18 +753,18 @@
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-links">MENÜ</button><nav id="primary-links" class="a nav__links marsc" aria-label="Ana menü">
       <a href="#urunler">ÜRÜNLER</a>
       <a href="#tarifler">İLHAM VEREN TARİFLER</a>
-      <a href="#iyilik">YUDUM DÜNYASI</a>
-      <a role="button" tabindex="0" data-preview-link="detail.html?id=expertise">YAĞ UZMANLIĞIMIZ</a>
-      <a role="button" tabindex="0" data-preview-link="detail.html?id=professional">PROFESYONEL ÇÖZÜMLER</a>
+      <a href="#iyilik">TOPRAKTAN SOFRAYA</a>
+      <a href="#sor">YUDUM’A SOR</a>
+      <a>PROFESYONEL ÇÖZÜMLER</a>
       <a href="#iletisim">İLETİŞİM</a>
     </nav>
     <div class="a nav__end">
       <button type="button" id="searchBtn" aria-label="Ara" aria-expanded="false" aria-controls="search"><img src="assets/images/nav-search.svg" alt=""></button>
       <span class="nav-language">EN</span>
     </div>
-    <form class="a search" id="search" role="search" onsubmit="return false">
+    <form class="a search" id="search" role="search">
       <label class="sr" for="q">Sitede ara</label>
-      <input id="q" type="search" placeholder="Ürün, tarif veya içerik ara…" autocomplete="off" />
+      <input id="q" name="search" required type="search" placeholder="Ürün, tarif veya içerik ara…" autocomplete="off" />
     </form>
   </div>
 <div class="mega-shade" hidden></div>
@@ -776,28 +777,15 @@
 
 <main>
 
-  <!-- ① HERO · Figma 5:2 ─────────────────────────────── -->
-  <section class="sec hero" id="top" aria-label="İyiliği doğadan, hafifliği Yudum’dan">
-    <div class="art">
-      <div class="lay" data-depth=".42" data-mouse="8"><img class="a hero__sky" src="assets/images/sky.jpg" alt="" /></div>
-      <div class="lay" data-depth=".24" data-mouse="16" data-fade="1">
-        <h1 class="a hero__title marsc">İyiliği<br />doğadan,<br />hafifliği<br />Yudum’dan</h1>
-      </div>
-      <div class="lay" data-depth="-.3" data-mouse="60">
-        <img class="a hero__clouds" src="assets/images/clouds-front.webp" alt="" />
-      </div>
-      <div class="lay" data-depth="-.08" data-mouse="30">
-        <img class="a hero__olive" data-rot="-0.015741" data-base="3" src="assets/images/hero-olive-472db934.webp" alt="Yudum Egemden Natürel Sızma Zeytinyağı" />
-      </div>
-      <div class="lay" data-depth="-.2" data-mouse="46">
-        <div class="a hero__sun" data-rot="0.014352" data-base="-5.5"><img src="assets/images/hero-sunflower-dfe94fc5.webp" alt="Yudum Ayçiçek Yağı" /></div>
-      </div>
-      <div class="a hero__fade" aria-hidden="true"></div>
-    </div>
+  <section class="sec hero campaign" id="top" aria-label="Yudum kampanya filmi">
+    <h1 class="sr">İyiliği doğadan, hafifliği Yudum’dan</h1>
+    <video class="campaign-video" id="campaign-film" width="1920" height="1080"
+      poster="assets/images/Yudum_Film_A_v4.webp" src="assets/videos/Yudum_Film_A_v4.mp4"
+      autoplay muted loop playsinline preload="metadata" aria-label="Yudum Ayçiçek Yağı ve Egemden Zeytinyağı reklam filmi"></video>
   </section>
 
   <!-- ② ÜRÜNLER · Figma 76:2714 / set 76:677 ────────── -->
-  <section class="sec stage" id="urunler" aria-roledescription="carousel" aria-label="Tüm ürünler">
+  <section class="sec stage" id="urunler" aria-roledescription="carousel" aria-label="Her sofraya bir Yudum iyilik">
     <div class="art" id="stageArt">
 
       <!-- 01 · AYÇİÇEK YAĞI -->
@@ -815,10 +803,10 @@
           <p class="a idx-num mar">01<span class="idx-of">/02</span></p>
           <span class="a idx-dash"></span>
           <p class="a idx-lbl cap10">AYÇİÇEK YAĞI</p>
-          <a class="a box marsc" role="button" tabindex="0" data-preview-link="detail.html?id=aycicek">ÜRÜNLERİ İNCELE</a>
+          <a class="a box marsc">ÜRÜNLERİ İNCELE</a>
         </div>
         <div class="prod"><img class="botany" src="assets/images/figma-imgSunflowerBck1.png" alt="" style="left:658px;top:425px;width:603px;height:322px" /><img src="assets/images/yudum-aycicek-1l-3461a352.png" alt="Yudum Ayçiçek Yağı 1 L" style="left:863px;top:243px;width:193.4px;height:560px" /></div>
-        <div class="slide__c product-copy">
+        <div class="slide__c product-copy"><p class="stage-motto mar">Her sofraya <br>bir Yudum iyilik.</p>
           <p class="a tag mar">Hafifim Hafifsin Hafif</p>
           <p class="a txt">Yerli çiftçimizin ayçiçeğinden; berrak, nötr lezzetli ve yemeğin üzerinde ağırlık bırakmayan.</p>
         </div>
@@ -839,23 +827,49 @@
           <p class="a idx-num mar">02<span class="idx-of">/02</span></p>
           <span class="a idx-dash"></span>
           <p class="a idx-lbl cap10">ZEYTİNYAĞI</p>
-          <a class="a box marsc" role="button" tabindex="0" data-preview-link="detail.html?id=egemden">ÜRÜNLERİ İNCELE</a>
+          <a class="a box marsc">ÜRÜNLERİ İNCELE</a>
         </div>
-        <div class="prod"><img class="botany" src="assets/images/figma-imgOlivebck1.png" alt="" style="left:727px;top:307px;width:433px;height:450px" /><img src="assets/images/yudum-sizma-zengin-1l-1799b68c.png" alt="Yudum Egemden Natürel Sızma Zeytinyağı 1 L" style="left:873px;top:222px;width:173.1px;height:574px" /></div>
-        <div class="slide__c product-copy">
+        <div class="prod"><img class="botany" src="assets/images/figma-imgOlivebck1.png" alt="" style="left:727px;top:307px;width:433px;height:450px" /><img src="assets/images/yudum-sizma-zengin-1l-1799b68c.png" alt="Yudum Natürel Sızma Zeytinyağı 1 L" style="left:873px;top:222px;width:173.1px;height:574px" /></div>
+        <div class="slide__c product-copy"><p class="stage-motto mar">Her sofraya <br>bir Yudum iyilik.</p>
           <p class="a tag mar">Ege’den sofraya, gurme bir derinlik.</p>
-          <p class="a txt">Egemden Natürel Sızma — erken hasat, soğuk sıkım. Salatanın, mezenin ve son dokunuşun yağı.</p>
+          <p class="a txt">Natürel sızmadan Riviera’ya, salatalar ve sıcak yemekler için farklı lezzetler.</p>
         </div>
       </article>
 
       <div class="tabs" role="tablist" aria-label="Ürün grubu">
         <button class="tab" role="tab" type="button" aria-selected="true" aria-controls="s0"><span>AYÇİÇEK YAĞI</span><svg class="product-tab-icon" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use href="#sunflower" /></svg></button>
-        <button class="tab" role="tab" type="button" aria-selected="false" aria-controls="s1" tabindex="-1"><span>ZEYTİN YAĞI</span><svg class="product-tab-icon" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use href="#olive" /></svg></button>
+        <button class="tab" role="tab" type="button" aria-selected="false" aria-controls="s1" tabindex="-1"><span>ZEYTİNYAĞI</span><svg class="product-tab-icon" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><use href="#olive" /></svg></button>
       </div>
     </div>
   </section>
 
   <!-- ②·⁵ YAĞ UZMANLIĞIMIZ — pinned scroll section (draft imagery) -->
+  <section id="sor" class="y-section pairing" aria-labelledby="ask-title">
+ <div class="y-topline"><span class="y-kicker y-section-label">YUDUM’A SOR</span><a class="box marsc y-cta">ÜRÜNLERİ İNCELE</a></div>
+ <div class="ask-grid"><div class="ask-copy">
+ <h2 class="y-title" id="ask-title">Hangi yemek için<br>hangi Yudum?</h2>
+ <div class="ask-mode" role="radiogroup" aria-label="Öneri yöntemi">
+ <label><input type="radio" name="mode" value="dish" checked aria-controls="match"><span>Yemeğe göre</span></label>
+ <label><input type="radio" name="mode" value="oil" aria-controls="oil-options"><span>Yağa göre</span></label>
+ </div>
+ <div class="oil-choice" id="oil-options" role="radiogroup" aria-label="Yağ tercihi" hidden>
+ <label><input type="radio" name="oil" value="aycicek" checked><span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#sunflower"/></svg>Ayçiçek Yağı</span></label>
+ <label><input type="radio" name="oil" value="zeytin"><span><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#olive"/></svg>Zeytinyağı</span></label>
+ </div>
+ <form id="match">
+ <label for="dish"><span>01</span>Ne pişiriyorsun?</label>
+ <div class="ask-field">
+  <input id="dish" type="text" maxlength="100" placeholder="Örn. Patates kızartması" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="dish-list" aria-autocomplete="list">
+  <div id="dish-list" class="ask-list" role="listbox" aria-label="Yemek önerileri" hidden></div>
+ </div>
+ <label for="method"><span>02</span>Nasıl pişiriyorsun?</label>
+ <div class="ask-field">
+  <input id="method" type="text" readonly placeholder="Yemeğe göre seç" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="method-list" aria-autocomplete="none">
+  <div id="method-list" class="ask-list" role="listbox" aria-label="Pişirme yöntemleri" hidden></div>
+ </div>
+ <button class="box marsc y-cta">YUDUM’A SOR</button><p id="message" role="status"></p></form></div>
+ <div class="ask-visual"><div class="oil-methods" hidden><h3 class="y-kicker y-section-label" id="method-title">PİŞİRME VE KULLANIM ŞEKİLLERİ</h3><div role="group" aria-labelledby="method-title"></div></div><div id="oil-result" hidden aria-live="polite"></div><div id="answer" aria-live="polite"></div>
+ <div class="suggestions" aria-label="Yemek seçimi"><button data-pick="0" aria-pressed="true"><img src="assets/relansman/food172.jpeg" alt="" loading="lazy"><span>Kızartma</span></button><button data-pick="1" aria-pressed="false"><img src="assets/relansman/food173.jpeg" alt="" loading="lazy"><span>Mezeler</span></button><button data-pick="2" aria-pressed="false"><img src="assets/relansman/food174.jpeg" alt="" loading="lazy"><span>Banmalık lezzetler</span></button><button data-pick="3" aria-pressed="false"><img src="assets/relansman/food176.jpeg" alt="" loading="lazy"><span>Mücver</span></button></div></div></div></section>
   <section class="jr" id="uzmanlik" aria-labelledby="jr-title">
     <div class="jr-sticky">
       <div class="jr-media" aria-hidden="true">
@@ -913,21 +927,24 @@
   <section class="y-section y-nature" id="iyilik" aria-labelledby="nature-title">
     <div class="y-landscape"><video class="y-landscape-video" src="assets/videos/Comp%201.mp4" poster="assets/images/current-natureScene.png" autoplay muted loop playsinline preload="metadata" aria-label="Zeytin ağacının altında zeytin ayıklayan iki kadın"></video></div>
     <div class="y-nature-copy">
-      <div class="y-nature-heading"><span class="y-kicker y-section-label">YUDUM DÜNYASI</span><img class="y-botanical" src="assets/images/current-imgZeytinDaliCizimi.svg" alt=""></div>
-      <h2 class="y-title" id="nature-title">İyilik, köklerinden<br><em>geleceğe uzanır.</em></h2>
+      <div class="y-nature-heading"><span class="y-kicker y-section-label">İYİLİĞİN YOLCULUĞU</span><img class="y-botanical" src="assets/images/current-imgZeytinDaliCizimi.svg" alt=""></div>
+      <h2 class="y-title" id="nature-title">Topraktan sofraya<br><em>iç rahatlığıyla.</em></h2>
       <p class="y-nature-description">Toprağın bereketine, üreticinin emeğine ve birlikte büyümenin gücüne inanıyoruz.</p>
       <div class="y-project">
-        <div class="y-project-tabs" role="tablist" aria-label="Sosyal sorumluluk projeleri">
-          <button id="project-tab-0" role="tab" aria-selected="true" aria-controls="project-panel-0">Kadın emeği</button>
-          <button id="project-tab-1" role="tab" aria-selected="false" aria-controls="project-panel-1" tabindex="-1">Yerli üretim</button>
-          <button id="project-tab-2" role="tab" aria-selected="false" aria-controls="project-panel-2" tabindex="-1">Doğaya değer</button>
-        </div>
-        <div class="y-project-panel" role="tabpanel" id="project-panel-0" aria-labelledby="project-tab-0"><h3>Egem’in bereketi, kadının emeği.</h3><p>Ayvalıklı kadınların hayalleriyle hayat bulan Egemden şişeleri. Her birinde ayrı bir hikâye, her birinde emek.</p><button class="box marsc y-cta" data-detail="women">HİKÂYEYİ KEŞFET</button></div>
-        <div class="y-project-panel" role="tabpanel" id="project-panel-1" aria-labelledby="project-tab-1" hidden><h3>Bu toprağın tohumu,<br>yarının bereketi.</h3><p>YDM2239 yerli ayçiçeği projesiyle üreticilerimizin yanında, tohumdan sofraya uzanan yolculuktayız.</p><button class="box marsc y-cta" data-detail="seed">PROJEYİ KEŞFET</button></div>
-        <div class="y-project-panel" role="tabpanel" id="project-panel-2" aria-labelledby="project-tab-2" hidden><h3>Doğanın saklı<br>bereketi.</h3><p>Yudum Egemden ve Tohum Derneği, Delice Zeytini Projesi ile yabani zeytin ağaçlarını ekonomiye kazandırıyor.</p><button class="box marsc y-cta" data-detail="delice">HİKÂYEYİ KEŞFET</button></div>
-      </div>
-    </div>
-  </section>
+        <div class="y-project-tabs" role="tablist" aria-label="Topraktan Sofraya">
+          <button id="project-tab-0" role="tab" aria-selected="false" aria-controls="project-panel-0" tabindex="-1"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 9h20M2 15h20"/></svg>Toprağın İyiliği</button>
+<button id="project-tab-1" role="tab" aria-selected="false" aria-controls="project-panel-1" tabindex="-1"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22V11m0 8C1 18 3 9 12 2c9 7 11 16 0 17Z"/></svg>Tohumun İyiliği</button>
+<button id="project-tab-2" role="tab" aria-selected="true" aria-controls="project-panel-2" tabindex="0"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="6" r="3"/><circle cx="4" cy="9" r="2"/><circle cx="20" cy="9" r="2"/><path d="M7 20v-6a5 5 0 0 1 10 0v6zm-3-1a3 3 0 0 1 0-6m16 0a3 3 0 0 1 0 6"/></svg>Emeğin İyiliği</button>
+<button id="project-tab-3" role="tab" aria-selected="false" aria-controls="project-panel-3" tabindex="-1"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C9 7 4 11 4 15a8 8 0 0 0 16 0c0-4-5-8-8-13Z" /></svg>Yağın İyiliği</button>
+<button id="project-tab-4" role="tab" aria-selected="false" aria-controls="project-panel-4" tabindex="-1"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v7q3 4 6 0V3M7 3v18M19 21V3q-5 3-5 11h5"/></svg>Sofranın İyiliği</button>
+<button id="project-tab-5" role="tab" aria-selected="false" aria-controls="project-panel-5" tabindex="-1"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21 3 12C-3 4 7 0 12 6c5-6 15-2 9 6ZM2 12h6l2-3 4 6 2-3h6"/></svg>Hayatın İyiliği</button>
+</div><div class="y-project-panel" role="tabpanel" id="project-panel-0" aria-labelledby="project-tab-0" hidden><h3>Bir zeytin ağacının anlattıkları.</h3><p>Bir zeytin ağacının gölgesinde toprağın ve mevsimlerin izini sürün.</p><a class="box marsc y-cta">HİKÂYEYİ KEŞFET</a></div>
+<div class="y-project-panel" role="tabpanel" id="project-panel-1" aria-labelledby="project-tab-1" hidden><h3>Bu toprağın tohumu, yarının bereketi.</h3><p>YDM2239 yerli ayçiçeği projesiyle üreticilerimizin yanında, tohumdan sofraya uzanan yolculuktayız.</p><a class="box marsc y-cta">PROJEYİ KEŞFET</a></div>
+<div class="y-project-panel" role="tabpanel" id="project-panel-2" aria-labelledby="project-tab-2" ><h3>Egem’in bereketi, kadının emeği.</h3><p>Ayvalıklı kadınların hayalleriyle hayat bulan Egemden şişeleri. Her birinde ayrı bir hikâye, her birinde emek.</p><a class="box marsc y-cta">PROJEYİ KEŞFET</a></div>
+<div class="y-project-panel" role="tabpanel" id="project-panel-3" aria-labelledby="project-tab-3" hidden><h3>Üretimden tadım masasına.</h3><p>Tadımda bir zeytinyağının kokusunu, dokusunu ve lezzetini nasıl değerlendirdiğimizi keşfedin.</p><a class="box marsc y-cta">ÜRETİM VE KALİTE</a></div>
+<div class="y-project-panel" role="tabpanel" id="project-panel-4" aria-labelledby="project-tab-4" hidden><h3>Hafif bir fikir, sıcak bir sofra.</h3><p>Tarladan gelen lezzetleri mevsimin malzemeleriyle buluşturan tariflerden ilham alın.</p><a class="box marsc y-cta">TARİFLERİ İNCELE</a></div>
+<div class="y-project-panel" role="tabpanel" id="project-panel-5" aria-labelledby="project-tab-5" hidden><h3>Doğanın saklı bereketi.</h3><p>Yudum Egemden ve Tohum Derneği, Delice Zeytini Projesi ile yabani zeytin ağaçlarını ekonomiye kazandırıyor.</p><a class="box marsc y-cta">PROJEYİ KEŞFET</a></div>
+</div></div></section>
 
   <div class="y-dunya-doku" aria-hidden="true"></div>
 
@@ -954,10 +971,10 @@
     <div class="y-newsletter"><h3>Güzel Şeylerden Haberiniz Olsun.</h3><p>Yeni tarifler, mevsimden ilham ve Yudum’dan hikâyeler.</p><form id="y-newsletter"><div class="y-email-row"><label for="y-email" class="sr">E-posta adresiniz</label><input id="y-email" type="email" placeholder="E-posta adresiniz" autocomplete="email" required aria-describedby="y-email-message"><button class="box marsc y-cta" type="submit">ABONE OL</button></div><p id="y-email-message" aria-live="polite"></p></form></div>
   </div>
   <div class="y-sitemap">
-    <nav aria-label="Alt menü ürünler"><h3>ÜRÜNLER</h3><ul><li><a href="#urunler" data-go="0">Ayçiçek Yağları</a></li><li><a href="#urunler" data-go="1">Egemden Zeytinyağları</a></li></ul></nav>
+    <nav aria-label="Alt menü ürünler"><h3>ÜRÜNLER</h3><ul><li><a href="#urunler" data-go="0">Ayçiçek Yağları</a></li><li><a href="#urunler" data-go="1">Zeytinyağları</a></li></ul></nav>
     <nav aria-label="Alt menü tarifler"><h3>İLHAM VEREN TARİFLER</h3><ul><li><button data-detail="pot">Tencere Yemekleri</button></li><li><button data-detail="olive">Zeytinyağlı Tarifleri</button></li><li><button data-detail="crisp">Kızartma Tarifleri</button></li><li><button data-detail="oven">Fırın Yemekleri</button></li></ul></nav>
-    <nav aria-label="Alt menü Yudum dünyası"><h3>YUDUM DÜNYASI</h3><ul><li><button data-detail="journal">Hikayemiz</button></li><li><button type="button">Üretim Tesislerimiz &amp; Kalite</button></li><li><a href="#iyilik">Sosyal Sorumluluk Projeleri</a></li></ul></nav>
-    <nav aria-label="Alt menü uzmanlık"><h3>YAĞ UZMANLIĞIMIZ</h3><ul><li><a role="button" tabindex="0" data-preview-link="detail.html?id=tadim">Zeytinyağı Tadımı</a></li><li><a role="button" tabindex="0" data-preview-link="detail.html?id=zeytinyagi-bilgileri">Zeytinyağına Dair Bilgiler</a></li><li><a role="button" tabindex="0" data-preview-link="detail.html?id=kizartma">Kızartmanın Püf Noktaları</a></li></ul></nav>
+    <nav aria-label="Alt menü Topraktan Sofraya"><h3>TOPRAKTAN SOFRAYA</h3><ul><li><button data-detail="journal">Hikayemiz</button></li><li><button type="button" data-detail="quality">Üretim Tesislerimiz &amp; Kalite</button></li><li><a href="#iyilik">Sosyal Sorumluluk Projeleri</a></li></ul></nav>
+    <nav aria-label="Alt menü uzmanlık"><h3>YUDUM’A SOR</h3><ul><li><a href="#sor">Hangi yemek için hangi Yudum?</a></li><li><a href="#uzmanlik">Yağ Uzmanlığımız</a></li><li><a>Zeytinyağı Tadımı</a></li><li><a>Zeytinyağına Dair Bilgiler</a></li><li><a>Kızartmanın Püf Noktaları</a></li></ul></nav>
     <nav aria-label="Alt menü kurumsal"><h3>KURUMSAL</h3><ul><li><button data-detail="journal">Hakkımızda</button></li><li><button data-detail="contact">İletişim</button></li><li><button data-detail="contact">İhracat</button></li></ul><p class="y-footer-label">YASAL</p><ul><li><button type="button">KVKK Aydınlatma Metni</button></li><li><button type="button">Gizlilik Politikası</button></li><li><button type="button">Çerez Politikası</button></li><li><button data-detail="contact">Sık Sorulan Sorular</button></li></ul></nav>
     <nav class="y-footer-contact" aria-label="Alt menü iletişim"><h3>BİZE ULAŞIN</h3><p class="y-footer-label">ÇAĞRI MERKEZİ</p><p>0850 000 00 00</p><a href="mailto:info@yudum.com.tr">info@yudum.com.tr</a><p class="y-footer-label y-follow-label">TAKİP ET</p><div class="y-footer-social"><span role="img" aria-label="Instagram"><img src="assets/images/current-imgGroup.svg" alt=""></span><span role="img" aria-label="X"><img src="assets/images/current-imgFrame2.svg" alt=""></span><span role="img" aria-label="YouTube"><img src="assets/images/current-imgGroup1.svg" alt=""></span><span role="img" aria-label="Facebook"><img src="assets/images/current-imgFrame3.svg" alt=""></span><span role="img" aria-label="LinkedIn"><img src="assets/images/current-imgGroup2.svg" alt=""></span></div><img class="y-tiryaki" src="assets/images/anadolu_logo.png" alt="Tiryaki Anadolu iştirakidir"></nav>
   </div>
@@ -965,9 +982,9 @@
 </footer>
 
 
-<script src="content.js?v=ambalaj-97fc97b"></script>
+<script src="content.js?v=hasat-tadim-2"></script>
 <script src="site.js"></script>
-<script src="journey.js" defer></script>
+<script src="sor.js?v=film-auto" defer></script><script src="journey.js" defer></script>
 <script>
 (function(){
   var root = document.documentElement;
@@ -1006,52 +1023,13 @@
     sBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
     if(open) setTimeout(function(){ q.focus(); }, 50);
   }
+  sForm.addEventListener('submit',e=>e.preventDefault());
   sBtn.addEventListener('click', function(){ setSearch(!nav.classList.contains('searching')); });
   /* any press outside the bar (and its toggle) closes it */
   document.addEventListener('pointerdown', function(e){
     if(nav.classList.contains('searching') && !sForm.contains(e.target) && !sBtn.contains(e.target)) setSearch(false);
   });
   addEventListener('keydown', function(e){ if(e.key === 'Escape') setSearch(false); });
-
-  /* ── ① hero parallax (scroll + pointer), in artboard px ── */
-  if(!reduced){
-    var layers = [].map.call(hero.querySelectorAll('[data-depth]'), function(el){
-      return {el:el, d:+el.dataset.depth, m:+(el.dataset.mouse || 0), f:!!el.dataset.fade};
-    });
-    /* bottles turn with scroll around their own centre, eased: data-base = angle at top, data-rot = deg per art px over the 1080px hero (olive 3°→-14°, sunflower -5.5°→10°) */
-    var spins = [].map.call(hero.querySelectorAll('[data-rot]'), function(el){
-      return {el:el, r:+el.dataset.rot, b:+(el.dataset.base || 0)};
-    });
-    var tx = 0, ty = 0, mx = 0, my = 0, ry = 0, running = false, raf = 0;
-    hero.addEventListener('pointermove', function(e){
-      var r = hero.getBoundingClientRect();
-      tx = (e.clientX / r.width - .5) * 2;
-      ty = ((e.clientY - r.top) / r.height - .5) * 2;
-    });
-    hero.addEventListener('pointerleave', function(){ tx = 0; ty = 0; });
-    var tick = function(){
-      mx += (tx - mx) * .06; my += (ty - my) * .06;
-      var y = Math.max(0, Math.min(scrollY / s, 1080));
-      layers.forEach(function(L){
-        L.el.style.transform = 'translate3d(' + (-mx * L.m).toFixed(2) + 'px,' + (y * L.d - my * L.m * .5).toFixed(2) + 'px,0)';
-        if(L.f) L.el.style.opacity = Math.max(0, 1 - Math.max(0, y - 300) / 650).toFixed(3); /* title holds full opacity for the first 300px of scroll */
-      });
-      ry += (y - ry) * .12;
-      spins.forEach(function(R){
-        R.el.style.transform = 'rotate(' + (R.b + ry * R.r).toFixed(3) + 'deg)';
-      });
-      raf = requestAnimationFrame(tick);
-    };
-    new IntersectionObserver(function(ent){
-      if(ent[0].isIntersecting && !running){
-        running = true;
-        ry = Math.max(0, Math.min(scrollY / s, 1080));   // start from the current scroll, not the stale eased value
-        mx = tx; my = ty;
-        tick();
-      }
-      else if(!ent[0].isIntersecting && running){ running = false; cancelAnimationFrame(raf); }
-    }).observe(hero);
-  }
 
   /* ── ② product stage: right-hand tabs + direction-aware wipe ── */
   var slides = [].slice.call(document.querySelectorAll('.slide'));
@@ -1273,10 +1251,10 @@
   const panel=nav.querySelector('.mega'),shade=nav.querySelector('.mega-shade');
   const topLinks=[...nav.querySelectorAll('.nav__links > a')];
   const data=[
-    {title:'Her sofraya<br>bir yudum iyilik.',description:'Ayçiçek yağlarından Egemden natürel sızma zeytinyağlarına; günlük mutfağın hafif ve lezzetli yağları.',label:'ÜRÜNLER',cta:'TÜM ÜRÜNLER',href:'#urunler',links:[['Ayçiçek Yağları','detail.html?id=aycicek'],['Egemden Zeytinyağları','detail.html?id=egemden'],['Tüm Ürünler','detail.html?id=egemden'],['Natürel Sızma Zeytinyağı','detail.html?id=sizma'],['Riviera Zeytinyağı','detail.html?id=riviera']],type:'product'},
-    {title:'Bugün sofranızda<br>ne var?',description:'Mevsimin malzemeleri, bir yudum ilham. Her gün yeniden keşfedilecek lezzetler.',label:'İLHAM VEREN TARİFLER',cta:'TÜM TARİFLER',href:'#tarifler',links:[['Tencere Yemekleri','#tarifler'],['Zeytinyağlı Tarifleri','#tarifler'],['Kızartma Tarifleri','#tarifler'],['Fırın Yemekleri','#tarifler']],type:'recipe',image:'assets/images/current-figma-menu-19-287-imgGorsel.png'},
-    {title:'İyilik, köklerinden<br>geleceğe uzanır.',description:'Toprağın bereketine, üreticinin emeğine ve birlikte büyümenin gücüne inanıyoruz.',label:'YUDUM DÜNYASI',cta:'YUDUM DÜNYASI',href:'#iyilik',links:[['Hikayemiz','#haberler'],['Üretim Tesislerimiz & Kalite','https://yudumtoptan.com/'],['Sosyal Sorumluluk Projeleri','#iyilik']],type:'world',image:'assets/images/current-figma-menu-20-322-imgGorsel.png'},
-    {title:'Yağ<br>Uzmanlığımız.',description:'',label:'YAĞ UZMANLIĞIMIZ',cta:'YAĞ UZMANLIĞIMIZ',href:'detail.html?id=expertise',links:[['Zeytinyağı Tadımı','detail.html?id=tadim'],['Zeytinyağına Dair Bilgiler','detail.html?id=zeytinyagi-bilgileri'],['Kızartmanın Püf Noktaları','detail.html?id=kizartma']],type:'expertise'},
+    {title:'Her sofraya<br>bir yudum iyilik.',description:'Ayçiçek yağlarından Egemden natürel sızma zeytinyağlarına; günlük mutfağın hafif ve lezzetli yağları.',label:'ÜRÜNLER',cta:'TÜM ÜRÜNLER',href:'urunler.html',links:[['Ayçiçek Yağları','urunler.html?grup=aycicek'],['Zeytinyağları','urunler.html?grup=zeytin'],['Natürel Sızma Zeytinyağı','urunler.html?grup=zeytin&tur=sizma'],['Riviera Zeytinyağı','detail.html?id=riviera']],type:'product'},
+    {title:'Bugün sofranızda<br>ne var?',description:'Mevsimin malzemeleri, bir yudum ilham. Her gün yeniden keşfedilecek lezzetler.',label:'İLHAM VEREN TARİFLER',cta:'TÜM TARİFLER',href:'#tarifler',links:[['Tencere Yemekleri','detail.html?id=pot'],['Zeytinyağlı Tarifleri','detail.html?id=olive'],['Kızartma Tarifleri','detail.html?id=crisp'],['Fırın Yemekleri','detail.html?id=oven']],type:'recipe',image:'assets/images/current-figma-menu-19-287-imgGorsel.png'},
+    {title:'Topraktan sofraya<br>iç rahatlığıyla.',description:'Toprağın bereketine, üreticinin emeğine ve birlikte büyümenin gücüne inanıyoruz.',label:'TOPRAKTAN SOFRAYA',cta:'TOPRAKTAN SOFRAYA',href:'#iyilik',links:[['Hikayemiz','#haberler'],['Üretim Tesislerimiz & Kalite','detail.html?id=quality'],['Sosyal Sorumluluk Projeleri','#iyilik']],type:'world',image:'assets/images/current-figma-menu-20-322-imgGorsel.png'},
+    {title:'Hangi yemek için<br>hangi Yudum?',description:'Ne pişirdiğini anlat, yemeğine uygun yağı birlikte seçelim.',label:'YUDUM’A SOR',cta:'YUDUM’A SOR',href:'#sor',links:[['Yağ Uzmanlığımız','#uzmanlik'],['Zeytinyağı Tadımı','detail.html?id=tadim'],['Zeytinyağına Dair Bilgiler','detail.html?id=zeytinyagi-bilgileri'],['Kızartmanın Püf Noktaları','detail.html?id=kizartma']],type:'expertise',image:'assets/images/uzmanlik-kizartma-draft.png'},
     {title:'Profesyonel<br>mutfakların ustalığı.',description:'Endüstriyel üretimden pastaneye; profesyonel mutfaklar için geliştirilmiş bitkisel yağlar.',label:'PROFESYONEL ÇÖZÜMLER',cta:'YUDUMTOPTAN',href:'detail.html?id=professional',links:[['Endüstriyel Çözümler','detail.html?id=endustriyel'],['Pastacılık Çözümleri','detail.html?id=pastacilik'],['Yudum Professional','detail.html?id=yudum-professional']],type:'professional',image:'assets/images/current-figma-menu-20-396-imgCizimBasak.svg'}
   ];
   let activeMenu=-1,closeTimer,hideTimer;
