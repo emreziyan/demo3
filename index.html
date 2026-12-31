@@ -441,21 +441,21 @@
      Her buton rengini --fill / --fill-fg ile verir. */
   .box:not(.a),.nl button{position:relative}
   .box,.nl button{overflow:hidden;isolation:isolate;transition:color .35s .35s,border-color .35s .35s}
-  .box::before,.nl button::before{
+  .box::before,.nl button::before,#uzmanlik .jr-fill{
     content:"";position:absolute;left:-1px;right:-1px;bottom:-1px;height:calc(100% + 9px);z-index:-1;pointer-events:none;
     background:var(--fill,currentColor);
     -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='8' viewBox='0 0 240 8'%3E%3Cpath d='M0 4C40 0 80 0 120 4S200 8 240 4V8H0Z'/%3E%3C/svg%3E") 0 0/240px 8px repeat-x,linear-gradient(#000 0 0) 0 7px/100% 100% no-repeat;
             mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='8' viewBox='0 0 240 8'%3E%3Cpath d='M0 4C40 0 80 0 120 4S200 8 240 4V8H0Z'/%3E%3C/svg%3E") 0 0/240px 8px repeat-x,linear-gradient(#000 0 0) 0 7px/100% 100% no-repeat;
     transform:translateY(100%);transition:transform 1.2s cubic-bezier(.6,.04,.28,1)}
   .box:hover,.box:focus-visible,.nl button:hover,.nl button:focus-visible{color:var(--fill-fg);border-color:var(--fill)}
-  .box:hover::before,.box:focus-visible::before,.nl button:hover::before,.nl button:focus-visible::before{
+  .box:hover::before,.box:focus-visible::before,.nl button:hover::before,.nl button:focus-visible::before,#uzmanlik .box:hover .jr-fill{
     transform:translateY(0);animation:oil 3.6s linear infinite}
   @keyframes oil{to{-webkit-mask-position:-240px 0,0 7px;mask-position:-240px 0,0 7px}}
 
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
     *,*::before,*::after{transition-duration:.01ms!important;transition-delay:0s!important}
-    .box::before,.nl button::before{animation:none!important}
+    .box::before,.nl button::before,#uzmanlik .jr-fill{animation:none!important}
   }
 /* Read-only reference: Znnez4Jm0ApE3MHD9ZRJQ7 / Anasayfa — 1920. */
 @font-face{font-family:Marcellus;src:url('assets/fonts/Marcellus-Regular.ttf') format('truetype');font-weight:400;font-style:normal;font-display:swap}
@@ -700,6 +700,43 @@
 <link rel="stylesheet" href="journey.css">
 <link rel="stylesheet" href="konsept.css?v=film-fit-iyilik">
 
+<style>
+#uzmanlik .jr-step .box{margin-top:clamp(16px,2.5vh,28px);--fill:var(--jr-ink);--fill-fg:var(--jr-bg);cursor:default;color:inherit}
+#uzmanlik .jr-step .box:hover{color:var(--jr-ink)}
+#uzmanlik .jr-step .box::before{content:none}
+#uzmanlik .jr-fill{z-index:1;color:var(--fill-fg)}
+#uzmanlik .jr-fill span{position:absolute;inset:9px 0 0;display:grid;place-items:center;transform:translateY(calc(-100% - 9px));transition:inherit}
+#uzmanlik .box:hover .jr-fill span{transform:translateY(0)}
+@media(min-width:901px) and (prefers-reduced-motion:no-preference){
+  #uzmanlik .jr-step{top:clamp(196px,27vh,420px)}
+  #uzmanlik .jr-num{font-size:min(7.4vw,10vh,124px)}
+  #uzmanlik .jr-step h3{font-size:min(4.4vw,6.6vh,78px)}
+  #uzmanlik .jr-step p{font-size:clamp(14px,min(1.05vw,1.7vh),17px)}
+}
+@media(min-width:901px) and (max-height:860px) and (prefers-reduced-motion:no-preference){
+  #uzmanlik .jr-num{font-size:min(4.6vw,8vh,84px)}
+  #uzmanlik .jr-step h3{font-size:min(3.3vw,5.8vh,54px)}
+  #uzmanlik .jr-step p{font-size:14px}
+}
+@media(min-width:901px) and (max-height:680px) and (prefers-reduced-motion:no-preference){
+  #uzmanlik .jr-inner{padding-top:6vh;padding-bottom:3vh}
+  #uzmanlik .jr-step{top:calc(6vh + 114px)}
+  #uzmanlik .jr-num{margin-bottom:8px}
+  #uzmanlik .jr-step p{max-width:62ch;margin-top:10px}
+}
+#haberler .y-story{display:flex;flex-direction:column;align-items:flex-start;height:auto}
+#haberler .y-story .y-photo{width:100%}
+#haberler .y-story h3{margin:0 0 24px;text-wrap:balance}
+#haberler .y-story .box{margin-top:auto}
+#journal-title{font-size:min(8.6vw,clamp(38px,4.010417vw,77px))}
+#oil-reader{margin:auto;width:min(620px,92vw);max-height:84dvh;padding:clamp(24px,4vw,52px);border:0;background:#efe8dc;color:#45311f;--fill:#45311f;--fill-fg:#efe8dc}
+#oil-reader::backdrop{background:rgba(23,26,19,.64)}
+#oil-reader h2{font:400 clamp(28px,3vw,42px)/1.15 var(--mar);margin:0 0 24px}
+#oil-reader p{font:400 16px/1.6 var(--sans);margin:16px 0}
+#oil-reader .box{margin-top:28px}
+#oil-reader .oil-index{display:block;width:100%;text-align:left;font:400 21px/1.4 var(--mar);padding:16px 0;border-top:1px solid #45311f40}
+#oil-reader .oil-index:hover{text-decoration:underline}
+</style>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="sunflower" viewBox="-50 -50 100 100">
     <g class="draw">
@@ -891,18 +928,21 @@
           <span class="jr-num">01</span>
           <h3>Kokudan lezzete,<br>zeytinyağını yakından tanıyın.</h3>
           <p>Zeytinyağının koku, tat ve dokusunu keşfetmeye davetlisiniz. Bu bölümde tadım dünyasından notlar ve uzmanlarımızın anlatımları yer alacak.</p>
+          <button class="box marsc y-cta" type="button" disabled>YAĞ UZMANLIĞI<span class="jr-fill" aria-hidden="true"><span>YAĞ UZMANLIĞI</span></span></button>
         </li>
         <li class="jr-step" id="jr-step-02">
           <span class="jr-shot"><img src="assets/images/uzmanlik-uretim-draft.png" alt="Modern yağ üretim tesisinde kalite kontrolü yapan uzman" loading="lazy" draggable="false"></span>
           <span class="jr-num">02</span>
           <h3>Zeytinlikten sofraya<br>uzanan yolculuk.</h3>
           <p>Zeytinin yolculuğu, üretim süreçleri ve farklı zeytinyağı çeşitleri. Bu bölüm, Yudum uzmanlarının paylaşacağı içeriklerle genişleyecek.</p>
+          <button class="box marsc y-cta" type="button" disabled>YAĞ UZMANLIĞI<span class="jr-fill" aria-hidden="true"><span>YAĞ UZMANLIĞI</span></span></button>
         </li>
         <li class="jr-step" id="jr-step-03">
           <span class="jr-shot"><img src="assets/images/uzmanlik-kizartma-draft.png" alt="Yağ sıcaklığını termometreyle kontrol ederek patates kızartan uzman şef" loading="lazy" draggable="false"></span>
           <span class="jr-num">03</span>
           <h3>Mutfağınıza eşlik eden<br><em>uzmanlık.</em></h3>
           <p>Yağ seçimi ve pişirme teknikleri üzerine uzmanlarımızın hazırlayacağı mutfak notlarını burada bulabileceksiniz.</p>
+          <button class="box marsc y-cta" type="button" disabled>YAĞ UZMANLIĞI<span class="jr-fill" aria-hidden="true"><span>YAĞ UZMANLIĞI</span></span></button>
         </li>
         </ol>
         <div class="jr-marquee">
@@ -939,22 +979,22 @@
 <button id="project-tab-4" role="tab" aria-selected="false" aria-controls="project-panel-4" tabindex="-1"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v7q3 4 6 0V3M7 3v18M19 21V3q-5 3-5 11h5"/></svg>Sofranın İyiliği</button>
 <button id="project-tab-5" role="tab" aria-selected="false" aria-controls="project-panel-5" tabindex="-1"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21 3 12C-3 4 7 0 12 6c5-6 15-2 9 6ZM2 12h6l2-3 4 6 2-3h6"/></svg>Hayatın İyiliği</button>
 </div><div class="y-project-panel" role="tabpanel" id="project-panel-0" aria-labelledby="project-tab-0" hidden><h3>Bir zeytin ağacının anlattıkları.</h3><p>Bir zeytin ağacının gölgesinde toprağın ve mevsimlerin izini sürün.</p><a class="box marsc y-cta">HİKÂYEYİ KEŞFET</a></div>
-<div class="y-project-panel" role="tabpanel" id="project-panel-1" aria-labelledby="project-tab-1" hidden><h3>Bu toprağın tohumu, yarının bereketi.</h3><p>YDM2239 yerli ayçiçeği projesiyle üreticilerimizin yanında, tohumdan sofraya uzanan yolculuktayız.</p><a class="box marsc y-cta">PROJEYİ KEŞFET</a></div>
-<div class="y-project-panel" role="tabpanel" id="project-panel-2" aria-labelledby="project-tab-2" ><h3>Egem’in bereketi, kadının emeği.</h3><p>Ayvalıklı kadınların hayalleriyle hayat bulan Egemden şişeleri. Her birinde ayrı bir hikâye, her birinde emek.</p><a class="box marsc y-cta">PROJEYİ KEŞFET</a></div>
+<div class="y-project-panel" role="tabpanel" id="project-panel-1" aria-labelledby="project-tab-1" hidden><h3>Bu toprağın tohumu, yarının bereketi.</h3><p>YDM2239 yerli ayçiçeği projesiyle üreticilerimizin yanında, tohumdan sofraya uzanan yolculuktayız.</p><button type="button" class="box marsc y-cta" data-project="seed" aria-haspopup="dialog">PROJEYE GİT</button></div>
+<div class="y-project-panel" role="tabpanel" id="project-panel-2" aria-labelledby="project-tab-2" ><h3>Egem’in bereketi, kadının emeği.</h3><p>Ayvalıklı kadınların hayalleriyle hayat bulan Egemden şişeleri. Her birinde ayrı bir hikâye, her birinde emek.</p><button type="button" class="box marsc y-cta" data-project="women" aria-haspopup="dialog">PROJEYE GİT</button></div>
 <div class="y-project-panel" role="tabpanel" id="project-panel-3" aria-labelledby="project-tab-3" hidden><h3>Üretimden tadım masasına.</h3><p>Tadımda bir zeytinyağının kokusunu, dokusunu ve lezzetini nasıl değerlendirdiğimizi keşfedin.</p><a class="box marsc y-cta">ÜRETİM VE KALİTE</a></div>
 <div class="y-project-panel" role="tabpanel" id="project-panel-4" aria-labelledby="project-tab-4" hidden><h3>Hafif bir fikir, sıcak bir sofra.</h3><p>Tarladan gelen lezzetleri mevsimin malzemeleriyle buluşturan tariflerden ilham alın.</p><a class="box marsc y-cta">TARİFLERİ İNCELE</a></div>
-<div class="y-project-panel" role="tabpanel" id="project-panel-5" aria-labelledby="project-tab-5" hidden><h3>Doğanın saklı bereketi.</h3><p>Yudum Egemden ve Tohum Derneği, Delice Zeytini Projesi ile yabani zeytin ağaçlarını ekonomiye kazandırıyor.</p><a class="box marsc y-cta">PROJEYİ KEŞFET</a></div>
+<div class="y-project-panel" role="tabpanel" id="project-panel-5" aria-labelledby="project-tab-5" hidden><h3>Doğanın saklı bereketi.</h3><p>Yudum Egemden ve Tohum Derneği, Delice Zeytini Projesi ile yabani zeytin ağaçlarını ekonomiye kazandırıyor.</p><button type="button" class="box marsc y-cta" data-project="delice" aria-haspopup="dialog">PROJEYE GİT</button></div>
 </div></div></section>
 
   <div class="y-dunya-doku" aria-hidden="true"></div>
 
   <section class="y-section y-journal" id="haberler" aria-labelledby="journal-title" data-carousel>
-    <div class="y-journal-heading"><div><p class="y-kicker y-section-label">BİZDEN HİKÂYELER</p><h2 class="y-title" id="journal-title">Her yudumda<br>bir hikâye.</h2></div><button class="box marsc y-cta" data-detail="journal">YUDUM’U KEŞFET</button></div>
-    <div class="y-track" tabindex="0" aria-label="Yudum hikâyeleri, ok tuşlarıyla gezinin">
-      <button class="y-story" data-detail="harvest"><span class="y-photo"><img src="assets/images/aegean-grove.webp" alt="Güneş ışığında zeytin ağaçları" loading="lazy" draggable="false"></span><span class="y-kicker">DOĞADAN İLHAM</span><h3>Bir zeytin ağacının<br>anlattıkları.</h3><span class="y-story-bottom">HİKÂYEYİ OKU </span></button>
-      <button class="y-story" data-detail="women"><span class="y-photo y-product-photo"><img src="assets/images/egemden-ayvalik.webp" alt="Ayvalıklı kadınların tasarladığı Egemden şişesi" loading="lazy" draggable="false"></span><span class="y-kicker">BİRLİKTE DAHA GÜZEL</span><h3>Bir şişeden çok daha<br>fazlası.</h3><span class="y-story-bottom">HİKÂYEYİ OKU </span></button>
-      <button class="y-story" data-detail="sunflower"><span class="y-photo y-product-photo"><img src="assets/images/stage-sunflower-8265daef.webp" alt="Yudum Ayçiçek Yağı" loading="lazy" draggable="false"></span><span class="y-kicker">SOFRANIN VAZGEÇİLMEZİ</span><h3>Güneşten gelen<br>bir yudum hafiflik.</h3><span class="y-story-bottom">HİKÂYEYİ OKU </span></button>
-      <button class="y-story" data-detail="delice"><span class="y-photo"><img src="assets/images/aegean-grove.webp" alt="Doğal bir zeytinlik" loading="lazy" draggable="false"></span><span class="y-kicker">TOPRAKTAN SOFRAYA</span><h3>Doğanın saklı<br>bereketi.</h3><span class="y-story-bottom">HİKÂYEYİ OKU </span></button>
+    <div class="y-journal-heading"><div><p class="y-kicker y-section-label">BLOG</p><h2 class="y-title" id="journal-title">Yağ Hakkında<br>Bilmedikleriniz</h2></div><button class="box marsc y-cta" type="button" id="oil-all" aria-haspopup="dialog">TÜM YAZILAR</button></div>
+    <div class="y-track" tabindex="0" aria-label="Yağ hakkında yazılar, ok tuşlarıyla gezinin">
+      <button type="button" class="y-story" aria-haspopup="dialog"><span class="y-photo"><img src="assets/images/aegean-grove.webp" alt="Güneş ışığında zeytin ağaçları" loading="lazy" draggable="false"></span><span class="y-kicker">HASAT</span><h3>Hasat zamanı tadı nasıl etkiler?</h3><span class="box marsc y-cta">YAZIYI OKU</span><template><p>Aynı ağaçtan farklı haftalarda toplanan zeytinlerin yağları farklı kokabilir. Erken hasatta taze çimen ve yeşil badem gibi kokular daha belirgin olabilir. Zeytin olgunlaştıkça daha yumuşak, olgun meyveleri çağrıştıran tatlar öne çıkabilir.</p><p>İki yağı yan yana tadarken önce kokularını karşılaştırın. Sonra küçük birer yudum alıp dilinizde hissettiğiniz acılığı ve boğazınızdaki yakıcılığı ayrı ayrı değerlendirin. Zeytinin çeşidi ve yetiştiği bölge de bu farklarda pay sahibidir.</p></template></button>
+      <button type="button" class="y-story" aria-haspopup="dialog"><span class="y-photo y-product-photo"><img src="assets/images/egemden-ayvalik.webp" alt="Ayvalıklı kadınların tasarladığı Egemden şişesi" loading="lazy" draggable="false"></span><span class="y-kicker">ZEYTİNYAĞI</span><h3>Zeytinyağı nasıl saklanır?</h3><span class="box marsc y-cta">YAZIYI OKU</span><template><p>Ocağın yanı elinizin altında olsa da yağ şişesi için iyi bir yer sayılmaz. Isı, ışık ve havayla temas, zeytinyağının kendine özgü kokusunu zamanla kaybetmesini hızlandırır.</p><p>Şişeyi doğrudan güneş almayan, serin bir dolapta tutun. Yağı kullandıktan sonra kapağını sıkıca kapatın. Büyük bir tenekeden küçük bir şişeye aktarıyorsanız temiz ve tamamen kuru bir şişe kullanın.</p></template></button>
+      <button type="button" class="y-story" aria-haspopup="dialog"><span class="y-photo y-product-photo"><img src="assets/images/stage-sunflower-8265daef.webp" alt="Yudum Ayçiçek Yağı" loading="lazy" draggable="false"></span><span class="y-kicker">AYÇİÇEK YAĞI</span><h3>Yüksek oleik ne demek?</h3><span class="box marsc y-cta">YAZIYI OKU</span><template><p>Ayçiçek yağının içinde farklı yağ asitleri bulunur. Etiketteki “yüksek oleik” ifadesi, yağın bileşiminde tekli doymamış bir yağ asidi olan oleik asidin payının yüksek olduğunu anlatır.</p><p>Bu farkın kaynağı kullanılan ayçiçeği çeşididir. Rafta iki ayçiçek yağını karşılaştırırken önce ürün adını, ardından etiketinde yer alan kullanım önerilerini okuyun.</p></template></button>
+      <button type="button" class="y-story" aria-haspopup="dialog"><span class="y-photo"><img src="assets/images/aegean-grove.webp" alt="Doğal bir zeytinlik" loading="lazy" draggable="false"></span><span class="y-kicker">TADIM</span><h3>Yağın rengi ne anlatır?</h3><span class="box marsc y-cta">YAZIYI OKU</span><template><p>Zeytinyağı altın sarısından koyu yeşile kadar farklı tonlarda olabilir. Zeytinin çeşidi ve hasat sırasındaki olgunluğu, yağa geçen doğal renk maddelerinin miktarını etkiler.</p><p>Yeşil bir yağın sarı bir yağdan daha kaliteli olduğunu yalnızca rengine bakarak söyleyemezsiniz. Profesyonel tadımlarda kullanılan koyu renkli bardaklar, rengin tadımcıyı yönlendirmesini önler. Böylece kokuya ve tada odaklanmak kolaylaşır.</p></template></button>
     </div>
     <div class="y-carousel-bottom"><p class="y-count" aria-live="polite"><b>01</b> <span>/ 04</span></p><div class="y-progress" aria-hidden="true"><i></i></div><div class="y-controls"><button class="y-control" data-prev aria-label="Önceki hikâye"><img src="assets/images/current-imgOk.svg" alt=""></button><button class="y-control" data-next aria-label="Sonraki hikâye"><img src="assets/images/current-imgOk1.svg" alt=""></button></div></div>
   </section>
@@ -984,6 +1024,36 @@
 
 <script src="content.js?v=film-v5"></script>
 <script src="site.js"></script>
+<dialog id="oil-reader" aria-labelledby="oil-title">
+  <h2 id="oil-title" tabindex="-1"></h2><div id="oil-copy"></div>
+  <form method="dialog"><button class="box marsc y-cta">KAPAT</button></form>
+</dialog>
+<script>
+(() => {
+  const reader=document.getElementById('oil-reader'), title=document.getElementById('oil-title'), copy=document.getElementById('oil-copy');
+  function read(heading, ...nodes){
+    title.textContent=heading;
+    copy.replaceChildren(...nodes);
+    if(!reader.open) reader.showModal();
+    reader.scrollTop=0;
+    title.focus({preventScroll:true});
+  }
+  document.querySelectorAll('#iyilik [data-project]').forEach(button=>{
+    button.onclick=()=>{
+      const project=window.YUDUM_CONTENT.articles[button.dataset.project];
+      read(project.title,...project.body.split('\n\n').map(text=>window.Yudum.el('p','',text)));
+    };
+  });
+  const posts=[...document.querySelectorAll('#haberler .y-story')];
+  const heading=post=>post.querySelector('h3').textContent;
+  posts.forEach(post=>post.onclick=()=>read(heading(post),post.querySelector('template').content.cloneNode(true)));
+  document.getElementById('oil-all').onclick=()=>read('Yağ Hakkında Bilmedikleriniz',...posts.map(post=>{
+    const button=window.Yudum.el('button','oil-index',heading(post));
+    button.onclick=post.onclick;
+    return button;
+  }));
+})();
+</script>
 <script src="sor.js?v=film-auto" defer></script><script src="journey.js" defer></script>
 <script>
 (function(){
