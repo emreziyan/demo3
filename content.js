@@ -2,8 +2,8 @@ window.YUDUM_CONTENT = {
   "version": 1,
   "hero": {
     "mode": "video",
-    "video": "assets/videos/Yudum_Film_A_v4.mp4",
-    "poster": "assets/images/Yudum_Film_A_v4.webp"
+    "video": "assets/videos/Yudum_Film_A_v5_20sn_1080p.mp4",
+    "poster": "assets/images/Yudum_Film_A_v5_20sn_1080p.webp"
   },
   "recipes": [
     {
